@@ -212,10 +212,11 @@ python -m pytest tests -q
 
 本项目仅用于技术学习和研究目的，所有数据和信号均来自币安 API，可能存在延迟或错误。所有监控结果、策略信号与回测结果**不构成任何投资建议**。加密货币合约交易具有高风险，据此操作，风险自负。
 
-## 支持本项目
+## 支持本项目  ————  您的支持是我更新下去的动力！
 
-![img.png](./juanzeng/weixin.png)![img.png](./juanzengzhifubao.png)
+![img.png](weixin.png)![img.png](zhifubao.png)
 
+## 联系QQ：1026304987
 
 ## 📄 许可证 (License)
 
