@@ -214,7 +214,7 @@ python -m pytest tests -q
 
 ## 支持本项目  ————  您的支持是我更新下去的动力！
 
-![img.png](weixin.png)
+![img.png](wexin.png)
 
 ## 联系QQ：1026304987
 
